@@ -1,12 +1,7 @@
 {
-  "name": "maharabova0-hue/pizza",
-  "description": "Base Pizza Factory Library",
-  "type": "library",
-  "autoload": {
-    "psr-4": {
-      "PizzaLib\\": "src/"
-    }
-  },
+  "name": "maharabova0-hue/lw-5",
+  "description": "Laboratory work 5",
+  "type": "project",
   "require-dev": {
     "phpstan/phpstan": "^2.1",
     "squizlabs/php_codesniffer": "^4.0"
